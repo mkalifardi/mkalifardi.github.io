@@ -266,8 +266,4 @@ The changing global trade landscape provides Indonesia with an opportunity to re
 - [Statistics Indonesia (BPS)](https://www.bps.go.id/)
 - [Ministry of Industry, Republic of Indonesia](https://kemenperin.go.id/)
 - [European Commission: Carbon Border Adjustment Mechanism](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en)
-#### Final Thought
 
-Indonesia can’t control global tariffs — but it can control its **credibility, consistency, and clarity**. That’s what long-term investors — and citizens — care about most.
-
-> In a world where trade rules are being rewritten, Indonesia must decide whether to be a price taker, a rule shaper — or worse, a cautionary tale.
