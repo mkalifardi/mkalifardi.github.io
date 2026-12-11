@@ -40,7 +40,7 @@ Among the measures being discussed are increased imports of US energy products a
 
 These measures deserve further consideration, particularly in relation to their long-term economic implications.
 
-##### Energy Import Commitments
+**Energy Import Commitments**
 
 Increasing oil and gas imports from the United States could form part of Indonesia's trade negotiations. From a diplomatic perspective, this may help address bilateral trade imbalances and strengthen economic relationships.
 
@@ -57,7 +57,7 @@ Changing the source of energy imports does not necessarily result in higher dome
 
 Nevertheless, any additional costs associated with trade concessions should be evaluated against the economic benefits obtained through those negotiations.
 
-##### Local Content Requirements (TKDN)
+**Local Content Requirements (TKDN)**
 
 Indonesia's TKDN policy is intended to encourage domestic manufacturing, develop local supply chains, and increase the participation of Indonesian companies in industrial activities.
 
@@ -85,7 +85,7 @@ Infrastructure, energy, and manufacturing projects typically involve substantial
 
 When these assumptions change significantly after an investment has been committed, the financial implications can be substantial.
 
-##### Regulatory Consistency
+**Regulatory Consistency**
 
 Investors need a reasonable degree of confidence that regulations will be implemented consistently and that policy changes will follow transparent procedures.
 
@@ -95,7 +95,7 @@ If the same requirements are subsequently relaxed, imported products may become 
 
 While governments must retain the flexibility to improve regulations, consideration should also be given to businesses that have made investment decisions under the previous regulatory framework.
 
-##### Impact on Investment Economics
+**Impact on Investment Economics**
 
 Regulatory uncertainty can directly influence how companies evaluate investment opportunities.
 
@@ -172,7 +172,7 @@ These include:
 
 Governance and administrative efficiency should also form part of this discussion.
 
-##### Informal Business Costs
+**Informal Business Costs**
 
 One issue that deserves greater attention is the presence of informal business costs, including *pungutan liar* or unauthorised levies.
 
