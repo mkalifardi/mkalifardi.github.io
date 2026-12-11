@@ -17,7 +17,3 @@ I decided to build it because I want to:
 - Sharpen my thinking through writing and reflection
 
 Everything here is a work in progress.  
-
----
-
-Thanks for reading - and welcome to the journey.
