@@ -13,7 +13,7 @@ The **Investment Lifecycle Guidelines (ILG)** provide a framework used by the Vi
 
 ---
 
-#### Phase 1: Strategic Assessment
+### Phase 1: Strategic Assessment
 
 A common mistake in infrastructure development is identifying a solution before properly understanding the problem. A proposal to construct a new facility, for example, may emerge before there is sufficient evidence that additional infrastructure is needed.
 
@@ -28,7 +28,7 @@ At this stage, the focus is on understanding the investment need rather than det
 
 <img src="/assets/images/ilm-map.png" alt="Investment Logic Map" style="width: 50%; max-width: 600px; display: block; margin: auto;" />
 
-##### Key Tools
+#### Key Tools
 
 - **Investment Logic Map (ILM):** A one-page representation of the relationship between investment problems, expected benefits, strategic responses, and potential solutions.
 - **Problem and Benefit Workshops:** Structured discussions involving key stakeholders to establish a shared understanding of the problem and the intended investment outcomes.
@@ -38,20 +38,20 @@ A project can be completed on time and within budget but still fail to deliver m
 
 ---
 
-#### Phase 2: Options Analysis
+### Phase 2: Options Analysis
 
 Once the investment need has been established, the next step is to identify and evaluate potential solutions.
 
 Options Analysis provides an opportunity to consider different approaches before committing significant resources to a particular investment. In some cases, the problem can be addressed through improvements to existing assets or changes in operational practices rather than new infrastructure development.
 
-##### Areas of Consideration
+#### Areas of Consideration
 
 - **Asset and Non-Asset Solutions:** Assess whether the problem requires new infrastructure, improvements to existing assets, operational changes, or policy interventions.
 - **Scale and Scope:** Determine the appropriate investment capacity based on current and future demand.
 - **Delivery Models:** Consider potential delivery approaches, including traditional procurement, Public-Private Partnerships (PPP), and project alliancing.
 - **Timing, Location, and Staging:** Assess when and where the investment should take place and whether phased implementation would be more appropriate.
 
-##### Evaluation Criteria
+#### Evaluation Criteria
 
 Potential options can be assessed against several criteria:
 
@@ -68,7 +68,7 @@ A comprehensive options analysis helps decision-makers understand these trade-of
 
 ---
 
-#### Common Challenges in Investment Planning
+### Common Challenges in Investment Planning
 
 Several issues can affect the quality of investment decisions, particularly during the early planning stages.
 
@@ -82,7 +82,7 @@ These challenges are not exclusive to public infrastructure projects. They are a
 
 ---
 
-#### Summary
+### Summary
 
 | Phase | Purpose | Key Tools |
 |---|---|---|
@@ -97,7 +97,7 @@ This distinction is particularly important in capital-intensive projects, where 
 
 ---
 
-#### Resources
+### Resources
 
 - [Investment Logic Map](https://www.dtf.vic.gov.au/investmentmanagement)
 - [Lifecycle Guidance Portal](https://www.lifecycleguidance.dtf.vic.gov.au)
