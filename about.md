@@ -44,10 +44,9 @@ Effective communicator and collaborative leader, skilled in stakeholder manageme
 **Project Facility Senior Engineer | PT ANTAM Tbk**  
 *Aug 2025 – Present*
 
-- Manage mine infrastructures, building, water utility system, and ensure compliance to applicable standards and safety regulations.
-- Manage cross-functional coordination, administration and third-party contractors for all construction and maintenance services. 
-- Plan capital expenditure and operational expenditure budget for annual construction and maintenance programs. 
-- Conduct people and performance review: people development, competency review, and compliance.
+- Manage facility development and advance works, coordinating engineering, construction planning, and project execution readiness.
+- Develop project financial models to evaluate investment feasibility, capital requirements, and financial performance, supporting strategic investment decisions. 
+- Forecast pre-operational feedstock requirements to support production readiness, material availability, and supply chain planning. 
 
 **Civil & Construction Assistant Manager | PT ANTAM Tbk**  
 *Jul 2021 – Jun 2024*
