@@ -28,7 +28,7 @@ At this stage, the focus is on understanding the investment need rather than det
 
 <img src="/assets/images/ilm-map.png" alt="Investment Logic Map" style="width: 50%; max-width: 600px; display: block; margin: auto;" />
 
-#### Key Tools
+**Key Tools**
 
 - **Investment Logic Map (ILM):** A one-page representation of the relationship between investment problems, expected benefits, strategic responses, and potential solutions.
 - **Problem and Benefit Workshops:** Structured discussions involving key stakeholders to establish a shared understanding of the problem and the intended investment outcomes.
@@ -44,14 +44,14 @@ Once the investment need has been established, the next step is to identify and 
 
 Options Analysis provides an opportunity to consider different approaches before committing significant resources to a particular investment. In some cases, the problem can be addressed through improvements to existing assets or changes in operational practices rather than new infrastructure development.
 
-#### Areas of Consideration
+**Areas of Consideration**
 
 - **Asset and Non-Asset Solutions:** Assess whether the problem requires new infrastructure, improvements to existing assets, operational changes, or policy interventions.
 - **Scale and Scope:** Determine the appropriate investment capacity based on current and future demand.
 - **Delivery Models:** Consider potential delivery approaches, including traditional procurement, Public-Private Partnerships (PPP), and project alliancing.
 - **Timing, Location, and Staging:** Assess when and where the investment should take place and whether phased implementation would be more appropriate.
 
-#### Evaluation Criteria
+**Evaluation Criteria**
 
 Potential options can be assessed against several criteria:
 
