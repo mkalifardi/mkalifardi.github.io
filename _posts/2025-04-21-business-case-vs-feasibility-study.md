@@ -21,7 +21,7 @@ While the earlier stages establish the investment need and evaluate potential so
 
 The primary objective is to demonstrate that the preferred investment option addresses the identified problem, delivers sufficient benefits, and can be implemented within acceptable financial, technical, and organisational constraints.
 
-##### Key Components of a Business Case
+**Key Components of a Business Case**
 
 A comprehensive Business Case generally includes:
 
@@ -47,7 +47,7 @@ They are also an important component of project preparation for Public-Private P
 
 The purpose of a feasibility study is to assess whether a proposed investment can be developed and operated successfully under a defined set of assumptions and constraints.
 
-##### Key Components of a Feasibility Study
+**Key Components of a Feasibility Study**
 
 Depending on the industry, project characteristics, and applicable regulatory requirements, a feasibility study may cover:
 
