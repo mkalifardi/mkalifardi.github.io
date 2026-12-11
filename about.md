@@ -132,9 +132,9 @@ Effective communicator and collaborative leader, skilled in stakeholder manageme
 
 ### Education
 
-- **Master of Engineering Management** | University of Melbourne (2025)  
-- **Professional Engineer Certification** | Institut Teknologi Bandung (2022)  
-- **Bachelor of Civil Engineering** | Institut Teknologi Bandung (2015)
+- **Master of Engineering Management**  University of Melbourne (2025)  
+- **Professional Engineer Certification**  Institut Teknologi Bandung (2022)  
+- **Bachelor of Civil Engineering**  Institut Teknologi Bandung (2015)
 
 ---
 
