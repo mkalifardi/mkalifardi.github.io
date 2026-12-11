@@ -10,7 +10,7 @@ Looking back at my professional experience, there are three lessons that have pa
 
 ---
 
-## 1. Project Planning Goes Beyond Technical Considerations
+### 1. Project Planning Goes Beyond Technical Considerations
 
 Project planning is often understood as a technical exercise involving scope definition, resource allocation, scheduling, and risk assessment. In practice, it also involves managing competing interests among stakeholders.
 
@@ -32,7 +32,7 @@ Planning should therefore be treated as an ongoing management process rather tha
 
 ---
 
-## 2. Understanding Project Economics Is as Important as Understanding Engineering
+### 2. Understanding Project Economics Is as Important as Understanding Engineering
 
 Early in my career as an engineer, I primarily viewed project performance through technical indicators such as construction quality, safety, cost, and schedule.
 
@@ -61,7 +61,7 @@ The earlier engineers understand the investment rationale, the better positioned
 
 ---
 
-## 3. Stakeholder Alignment Is Critical to Project Delivery
+### 3. Stakeholder Alignment Is Critical to Project Delivery
 
 One of the recurring challenges I have encountered in capital projects is the difference in expectations between project owners, consultants, and contractors.
 
@@ -88,7 +88,7 @@ For me, this is one of the most important aspects of project management. A proje
 
 ---
 
-## Final Reflections
+### Final Reflections
 
 My experience in toll road and mining infrastructure development has gradually changed how I view capital project management.
 
