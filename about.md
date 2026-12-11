@@ -19,8 +19,11 @@ permalink: /about/
 ### Summary
 
 
-- High performing project manager with ~9 years’ experience successfully delivering and managing various infrastructure project for infrastructure developer and mining company in Indonesia.
-- Resourceful communicator, adept at establishing and developing relationships across cultures, all organizational levels. Able to motivate operation teams, efficiently oversee projects and accelerated work schedules.
+Results-driven engineering and project management professional with multidisciplinary experience in infrastructure development, mining operations, and engineering consultancy in Indonesia. Demonstrated ability to manage complex capital projects, coordinate multidisciplinary teams, and deliver engineering solutions aligned with business objectives.
+
+Strong analytical and strategic problem-solving capabilities, combining civil engineering expertise, engineering management, digital technologies, and data-driven decision-making to improve operational efficiency, optimise resources, and support sustainable infrastructure development.
+
+Effective communicator and collaborative leader, skilled in stakeholder management, cross-functional coordination, contractor management, and team development across diverse organisational and cultural environments.
 - Achievements include:
     - Led the reuse of tire waste from hauling trucks as a sustainable material in structural support, reducing landfill waste and enhancing construction durability.
     - Implemented and coached the team in Autodesk BIM, improving project efficiency, streamlining workflows, and reducing material waste through precise planning and resource management
@@ -31,14 +34,22 @@ permalink: /about/
 ### Skills
 
 - **Key Skills** – Project Management, Stakeholder Management, Construction Management, Cost Control  
-- **Tools** – AutoCAD Civil 3D, Revit, MS Project, QGIS, SQL, Excel, Python, Power BI  
+- **Tools** – Autodesk Civil 3D, Revit, MS Project, QGIS, SQL, Excel, Python, Power BI  
 
 
 ---
 
 ### Experience
 
-**Civil & Construction Assistant Manager — PT ANTAM Tbk**  
+**Project Facility Senior Engineer | PT ANTAM Tbk**  
+*Aug 2025 – Present*
+
+- Manage mine infrastructures, building, water utility system, and ensure compliance to applicable standards and safety regulations.
+- Manage cross-functional coordination, administration and third-party contractors for all construction and maintenance services. 
+- Plan capital expenditure and operational expenditure budget for annual construction and maintenance programs. 
+- Conduct people and performance review: people development, competency review, and compliance.
+
+**Civil & Construction Assistant Manager | PT ANTAM Tbk**  
 *Jul 2021 – Jun 2024*
 
 - Manage mine infrastructures, building, water utility system, and ensure compliance to applicable standards and safety regulations.
@@ -53,7 +64,7 @@ permalink: /about/
 - Reviewed contractor claims, inspected site progress, and tracked costs  
 - Designed site layout plans using Civil 3D, AutoCAD, and QGIS
 
-**Assistant QHSE & Engineering Manager — PT Jasa Marga (Persero) Tbk**  
+**Assistant QHSE & Engineering Manager | PT Jasa Marga (Persero) Tbk**  
 *Aug 2016 – Dec 2018*
 
 - Supervised QHSE and construction documentation for Batang–Semarang toll road  
@@ -107,9 +118,9 @@ permalink: /about/
 
 ### Education
 
-- **Master of Engineering Management** — University of Melbourne (Expected 2025)  
-- **Professional Engineer Certification** — Institut Teknologi Bandung (2022)  
-- **Bachelor of Civil Engineering** — Institut Teknologi Bandung (2015)
+- **Master of Engineering Management** | University of Melbourne (2025)  
+- **Professional Engineer Certification** | Institut Teknologi Bandung (2022)  
+- **Bachelor of Civil Engineering** | Institut Teknologi Bandung (2015)
 
 ---
 
