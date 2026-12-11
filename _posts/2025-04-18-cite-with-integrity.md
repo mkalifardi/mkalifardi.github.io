@@ -123,4 +123,3 @@ The objective is not simply to produce a correctly formatted reference list. It 
 Whether writing a university assignment, conducting research, or preparing an engineering report, understanding where information comes from is as important as understanding the information itself.
 
 Good referencing habits take time to develop, but they contribute to more transparent, credible, and reliable work.
----
