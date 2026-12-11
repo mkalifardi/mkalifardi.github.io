@@ -164,4 +164,3 @@ A feasibility study provides the technical, economic, and financial evidence nee
 For engineers involved in capital project development, understanding both approaches is useful. It provides a better understanding of how engineering proposals are evaluated, how investment decisions are made, and how individual projects contribute to broader organisational objectives.
 
 Ultimately, establishing that a project is feasible is an important step. Establishing that it is the most appropriate investment among the available alternatives requires a broader assessment.
----
