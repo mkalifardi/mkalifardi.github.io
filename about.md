@@ -116,6 +116,45 @@ Effective communicator and collaborative leader, skilled in stakeholder manageme
 ### Certification
 
 <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+  <a href="https://credentials.corporatefinanceinstitute.com/fb3ad0e1-5b54-45cb-9e7c-d4e10cefc41b#acc.nfUG1DpQ" target="_blank">
+    <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/191928501" alt="FMVA" width="70" height="70" style="border-radius: 6px;" />
+  </a>
+  <div>
+    <a href="https://credentials.corporatefinanceinstitute.com/fb3ad0e1-5b54-45cb-9e7c-d4e10cefc41b#acc.nfUG1DpQ" target="_blank" style="font-weight: bold; text-decoration: none; color: inherit;">
+      Financial Modeling & Valuation Analyst (FMVA®)
+    </a><br />
+    Corporate Finance Institute® (CFI)<br />
+    Issued Aug 2026
+  </div>
+</div>
+
+<div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+  <a href="https://iqfmembers.org/CertStatus.asp?IQFnumber=MK15900" target="_blank">
+    <img src="https://iqfmembers.org/IQF_Logo_Small.JPG" alt="Lean Six Sigma Green Belt" width="70" height="70" style="border-radius: 6px;" />
+  </a>
+  <div>
+    <a href="https://iqfmembers.org/CertStatus.asp?IQFnumber=MK15900" target="_blank" style="font-weight: bold; text-decoration: none; color: inherit;">
+      Lean Six Sigma Green Belt
+    </a><br />
+    International Quality Federation - IQF USA<br />
+    Issued Jun 2026
+  </div>
+</div>
+
+<div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+  <a href="https://www.credly.com/badges/2a7f1f13-2c2d-4237-8945-8a0d92a840fa/linked_in_profile" target="_blank">
+    <img src="https://images.credly.com/size/680x680/images/94f4180f-4139-4529-9cd1-c5ae95b12f5f/blob" alt="Autodesk Certified Badge" width="70" height="70" style="border-radius: 6px;" />
+  </a>
+  <div>
+    <a href="https://www.credly.com/badges/2a7f1f13-2c2d-4237-8945-8a0d92a840fa/linked_in_profile" target="_blank" style="font-weight: bold; text-decoration: none; color: inherit;">
+      McKinsey Forward Program
+    </a><br />
+    McKinsey.org<br />
+    Issued Jul 2025
+  </div>
+</div>
+
+<div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
   <a href="https://www.credly.com/badges/7c7f2abd-abc7-449b-91c8-755b16f155ed/linked_in_profile" target="_blank">
     <img src="https://images.credly.com/images/95039132-9073-4745-94d5-33b43b24ef79/image.png" alt="Autodesk Certified Badge" width="70" height="70" style="border-radius: 6px;" />
   </a>
@@ -124,7 +163,7 @@ Effective communicator and collaborative leader, skilled in stakeholder manageme
       Autodesk Certified Professional in Civil 3D
     </a><br />
     Autodesk<br />
-    Awarded Oct 2022
+    Issued Oct 2022
   </div>
 </div>
 
@@ -132,9 +171,9 @@ Effective communicator and collaborative leader, skilled in stakeholder manageme
 
 ### Education
 
-- **Master of Engineering Management**  University of Melbourne (2025)  
-- **Professional Engineer Certification**  Institut Teknologi Bandung (2022)  
-- **Bachelor of Civil Engineering**  Institut Teknologi Bandung (2015)
+- **Master of Engineering Management** - University of Melbourne (2025)  
+- **Professional Engineer Certification** - Institut Teknologi Bandung (2022)  
+- **Bachelor of Civil Engineering** - Institut Teknologi Bandung (2015)
 
 ---
 
