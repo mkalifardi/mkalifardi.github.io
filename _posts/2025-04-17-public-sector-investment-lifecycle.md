@@ -5,85 +5,95 @@ date: 2025-04-17
 tags: [investment, infrastructure, policy, victoria, public-value]
 ---
 
-When governments invest in infrastructure—hospitals, transport systems, digital services—it’s not just about pouring concrete or upgrading servers. It’s about solving public problems, creating long-term value, and making difficult trade-offs under limited resources.
+When governments invest in infrastructure, whether in hospitals, transport systems, or digital services, the objective goes beyond delivering physical assets. Public investment should address existing problems, improve service delivery, and create long-term value within limited financial resources.
 
-But how do we know **what’s worth funding**? Or whether a proposal is even **needed** in the first place?
+One of the challenges in infrastructure planning is determining which investments are necessary and which solutions offer the best value to the public.
 
-This is where the **Investment Lifecycle Guidelines (ILG)** come in—a decision-making framework used by the Victorian Government to assess, prioritize, and manage public investment. In this post, I’ll unpack the **first two phases** of the lifecycle: **Strategic Assessment** and **Options Analysis**.
+The **Investment Lifecycle Guidelines (ILG)** provide a framework used by the Victorian Government to assess, prioritise, and manage public investments. In this post, I will discuss the first two phases of the investment lifecycle: Strategic Assessment and Options Analysis.
 
 ---
 
-#### Phase 1: Strategic Assessment — Ask the Right Question First
+#### Phase 1: Strategic Assessment
 
-> _"Don’t start with a solution. Start with a problem."_
+A common mistake in infrastructure development is identifying a solution before properly understanding the problem. A proposal to construct a new facility, for example, may emerge before there is sufficient evidence that additional infrastructure is needed.
 
-Too often in the public sector (and in business), investments are shaped by assumptions rather than needs. Strategic Assessment flips the script. It asks:
+Strategic Assessment focuses on establishing the justification for an investment by addressing several fundamental questions:
 
-- What is the actual **service gap or problem**?
-- How does this align with broader **government policy**?
-- What are the expected **outcomes** for the public?
+- What is the existing problem or service gap?
+- What evidence supports the need for investment?
+- How does the investment align with government policies and strategic objectives?
+- What benefits are expected from addressing the problem?
 
-At this stage, the focus is not on the **asset** (e.g., a building or system), but on the **logic** behind the investment.
+At this stage, the focus is on understanding the investment need rather than determining the specific asset to be delivered.
 
 <img src="/assets/images/ilm-map.png" alt="Investment Logic Map" style="width: 50%; max-width: 600px; display: block; margin: auto;" />
 
-##### Key Tools:
-- **Investment Logic Map (ILM):** A one-page model showing the cause-effect relationship between the problem, expected benefits, and a conceptual solution.
-- **Problem & Benefit Workshops:** Short, focused workshops with investors and delivery teams to articulate needs, risks, and outcomes.
-- **Benefit Management Plan (BMP):** A document linking outcomes to clear, measurable KPIs.
+##### Key Tools
 
-##### Why It Matters:
-> You can’t manage what you haven’t clarified.
+- **Investment Logic Map (ILM):** A one-page representation of the relationship between investment problems, expected benefits, strategic responses, and potential solutions.
+- **Problem and Benefit Workshops:** Structured discussions involving key stakeholders to establish a shared understanding of the problem and the intended investment outcomes.
+- **Benefit Management Plan (BMP):** A document that defines expected benefits, performance indicators, and the approach to measuring investment outcomes.
 
-A weak strategic assessment leads to wasted money—even if a project is “delivered on time.” This phase ensures that every investment begins with **intentionality** and **public value** in mind.
+A project can be completed on time and within budget but still fail to deliver meaningful benefits. This is why establishing a sound investment rationale is just as important as managing project delivery.
 
 ---
 
-#### Phase 2: Options Analysis — Explore Before You Commit
+#### Phase 2: Options Analysis
 
-> _"There are always more ways to solve a problem than you think."_
+Once the investment need has been established, the next step is to identify and evaluate potential solutions.
 
-Once you’ve clarified the need, the next question is: **how best to solve it?**
+Options Analysis provides an opportunity to consider different approaches before committing significant resources to a particular investment. In some cases, the problem can be addressed through improvements to existing assets or changes in operational practices rather than new infrastructure development.
 
-Options Analysis is about broad thinking before narrow decisions. It avoids the trap of assuming the first (or loudest) solution is the right one.
+##### Areas of Consideration
 
-##### What’s Explored:
-- **Asset vs Non-Asset Solutions:** Could a policy change or partnership work instead of building something new?
-- **Scale & Scope:** Should the solution be small and flexible or large and future-proof?
-- **Delivery Models:** Traditional procurement vs Public-Private Partnerships (PPP) or project alliancing?
-- **Timing, Location, and Staging:** Is now the best time? Can it be staged? Where’s the highest impact?
+- **Asset and Non-Asset Solutions:** Assess whether the problem requires new infrastructure, improvements to existing assets, operational changes, or policy interventions.
+- **Scale and Scope:** Determine the appropriate investment capacity based on current and future demand.
+- **Delivery Models:** Consider potential delivery approaches, including traditional procurement, Public-Private Partnerships (PPP), and project alliancing.
+- **Timing, Location, and Staging:** Assess when and where the investment should take place and whether phased implementation would be more appropriate.
 
-##### Evaluation Criteria:
-- Strategic fit and urgency
-- Cost-benefit performance
-- Risk and uncertainty
-- Lifecycle costs (not just capital)
-- Alignment with other public initiatives
+##### Evaluation Criteria
 
-##### Why It Matters:
-> A well-framed options analysis often reveals that the **best solution is not the most expensive one.**
+Potential options can be assessed against several criteria:
 
-This phase saves public money by **screening poor options early**—before the business case burns time and budget.
+- Alignment with strategic objectives
+- Economic costs and benefits
+- Technical and operational feasibility
+- Risks and uncertainties
+- Whole-of-life costs
+- Alignment with other government initiatives
 
----
+For example, increasing the capacity of a transport corridor does not necessarily require constructing a new road. Improvements to public transport services, traffic management, or existing road infrastructure may provide a more cost-effective outcome.
 
-#### Deeper Insight: What We Often Get Wrong
-
-1. **Solution-Led Thinking:** We chase new buildings or shiny tech before clarifying why they’re needed.
-2. **Poor Problem Framing:** If stakeholders don’t agree on the problem, they won’t agree on the fix.
-3. **Lack of Alternatives:** When only one option is presented, decision-makers can't assess trade-offs.
-4. **Siloed Planning:** Without early coordination, we risk duplicated effort and fragmented public outcomes.
+A comprehensive options analysis helps decision-makers understand these trade-offs before progressing to more detailed business case development.
 
 ---
 
-#### Summary: From Logic to Leverage
+#### Common Challenges in Investment Planning
 
-| Phase               | Purpose                                      | Tools Used                           |
-|--------------------|----------------------------------------------|--------------------------------------|
-| Strategic Assessment | Define the business need and public value     | ILM, Benefit Management Plan         |
-| Options Analysis     | Explore and compare delivery options          | Cost-benefit tools, Option Ranking   |
+Several issues can affect the quality of investment decisions, particularly during the early planning stages.
 
-Together, these two phases ensure that **investments are worth doing** before deciding **how** to do them.
+1. **Solution-led planning:** Projects are initiated around a preferred solution without sufficient evidence of the underlying problem.
+2. **Poor problem definition:** Different stakeholders may have different interpretations of the problem, resulting in conflicting investment objectives.
+3. **Limited alternatives:** Insufficient consideration of alternative solutions makes it difficult to determine whether the proposed investment represents value for money.
+4. **Fragmented planning:** A lack of coordination between organisations can lead to duplicated investments and inefficient resource allocation.
+5. **Focus on capital costs:** Investment decisions may overlook long-term operating, maintenance, and asset replacement costs.
+
+These challenges are not exclusive to public infrastructure projects. They are also relevant to capital investment decisions in the private sector, particularly in asset-intensive industries such as mining, manufacturing, energy, and transportation.
+
+---
+
+#### Summary
+
+| Phase | Purpose | Key Tools |
+|---|---|---|
+| Strategic Assessment | Establish the investment need, strategic alignment, and expected benefits | Investment Logic Map, Benefit Management Plan |
+| Options Analysis | Identify and evaluate alternative solutions | Options assessment, cost-benefit analysis, risk assessment |
+
+The main takeaway from these two phases is the importance of separating the investment decision from the project delivery decision.
+
+Before considering how a project should be delivered, decision-makers need to establish whether the investment is necessary and whether the proposed solution is the most appropriate way to address the problem.
+
+This distinction is particularly important in capital-intensive projects, where decisions made during the early planning stages can significantly influence long-term costs, operational performance, and investment returns.
 
 ---
 
