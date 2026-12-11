@@ -41,7 +41,7 @@ Effective communicator and collaborative leader, skilled in stakeholder manageme
 
 ### Experience
 
-**Project Facility Senior Engineer | PT ANTAM Tbk**  
+**Project Facility Senior Engineer | PT ANTAM (Persero) Tbk**  
 *Aug 2025 – Present*
 
 - Manage facility development and advance works, coordinating engineering, construction planning, and project execution readiness.
@@ -56,7 +56,7 @@ Effective communicator and collaborative leader, skilled in stakeholder manageme
 - Plan capital expenditure and operational expenditure budget for annual construction and maintenance programs. 
 - Conduct people and performance review: people development, competency review, and compliance.
 
-**Civil Engineer — PT ANTAM Tbk**  
+**Civil Engineer | PT ANTAM Tbk**  
 *Jan 2019 – Jun 2021*
 
 - Prepared technical and financial evaluations for engineering projects  
@@ -73,6 +73,19 @@ Effective communicator and collaborative leader, skilled in stakeholder manageme
 ---
 
 ### Recognition
+
+<div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+  <a href="https://badges.parchment.au/public/assertions/8KcXgl6pQQmsNr4UqtRDbw" target="_blank">
+    <img src="https://media.badges.parchment.au/uploads/badges/assertion-8KcXgl6pQQmsNr4UqtRDbw.svg?versionId=RCxFcC8mN2Yfi4zKcqI8zy_BuLMUPRKm" alt="Melbourne Plus Badge" width="70" height="70" style="border-radius: 6px;" />
+  </a>
+  <div>
+    <a href="https://badges.parchment.au/public/assertions/8KcXgl6pQQmsNr4UqtRDbw" target="_blank" style="font-weight: bold; text-decoration: none; color: inherit;">
+      Melbourne Plus: Community Engagement
+    </a><br />
+    University of Melbourne<br />
+    Awarded Jul 2025
+  </div>
+</div>
 
 <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
   <a href="https://au.badgr.com/public/assertions/FevBKvM4SJ-XM1H6ddgojg" target="_blank">
@@ -99,6 +112,8 @@ Effective communicator and collaborative leader, skilled in stakeholder manageme
     Awarded Sep 2024
   </div>
 </div>
+
+### Certification
 
 <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
   <a href="https://www.credly.com/badges/7c7f2abd-abc7-449b-91c8-755b16f155ed/linked_in_profile" target="_blank">
@@ -135,6 +150,9 @@ Maintaining a markdown-first second brain (this site!) to document ongoing learn
 
 ### Interests
 
+- Geotechnical engineering
+- Project management
+- Construction engineering and management
 - Transport systems, sustainable infrastructure, and smart mobility  
 - Financial modeling for capital-intensive projects  
 - Productivity, learning, and second-brain workflows
